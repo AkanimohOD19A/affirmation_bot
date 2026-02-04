@@ -1,19 +1,19 @@
-# ✨ Telegram Affirmations Bot
+# Telegram Affirmations Bot
 
 A free, open-source Telegram bot that sends random affirmations and motivational messages throughout the day.
 
-## 🌟 Features
+## Features
 
-- 📱 **Multi-user support** - Anyone can use the bot
-- 🎲 **Random scheduling** - Affirmations sent at random times
-- ⚙️ **Customizable** - Users can set preferences
-- 💬 **Interactive** - Respond to commands and messages
-- 🆓 **Completely free** - No limits, no subscriptions
+- **Multi-user support** - Anyone can use the bot
+- **Customizable** - Users can set preferences
+- **Interactive** - Respond to commands and messages
+- **Completely free** - No limits, no subscriptions
+- **Random scheduling** - Affirmations sent at random times
 
-## 🚀 Quick Start
+## Quick Start
 
 ### For Users
-1. Find the bot on Telegram: [@YOUR_BOT_USERNAME](https://t.me/YOUR_BOT_USERNAME)
+1. Find the bot on Telegram: [@my_affirmation_fr_bot](https://web.telegram.org/k/#@my_affirmation_fr_bot)
 2. Send `/start` to subscribe
 3. Receive daily affirmations automatically!
 
@@ -44,7 +44,7 @@ python telegram_app_multiuser.py
 
 See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for detailed instructions.
 
-## 📝 Commands
+## Commands
 
 - `/start` - Subscribe to daily affirmations
 - `/affirmation` - Get an instant affirmation
@@ -54,21 +54,21 @@ See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for detailed instructions.
 - `/resume` - Resume daily affirmations
 - `/help` - Show all commands
 
-## ⚙️ Customization
+## Customization
 
 Users can customize:
 - Number of messages per day (1-10)
 - Time window (e.g., 8 AM - 10 PM)
 - Pause/resume subscription
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python 3.11
 - Flask (web server)
 - pyTelegramBotAPI (Telegram integration)
 - APScheduler (scheduling)
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 affirmations-bot/
@@ -80,7 +80,7 @@ affirmations-bot/
 └── .env                       # Environment variables (create this)
 ```
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Feel free to:
 - Add more affirmations
@@ -88,17 +88,17 @@ Contributions are welcome! Feel free to:
 - Fix bugs
 - Improve documentation
 
-## 📄 License
+## License
 
 MIT License - feel free to use this project however you'd like!
 
-## 🙏 Credits
+## Credits
 
 Built with ❤️ to spread positivity and motivation.
 
-## 📞 Support
+## Support
 
-Having issues? Open an [issue](https://github.com/YOUR_USERNAME/affirmations-bot/issues) on GitHub.
+Having issues? Open an [issue](https://github.com/AkanimohOD19A/affirmation_bot/issues) on GitHub.
 
 ---
 
